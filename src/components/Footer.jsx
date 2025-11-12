@@ -69,6 +69,7 @@ const Footer = () => {
       
       <div className="max-w-7xl mx-auto pt-8 mt-8 border-t border-gray-700 text-center text-gray-400">
         <p>&copy; {currentYear} INSPECTX. All rights reserved.</p>
+        <p className="mt-2">Developed by altroneindia</p>
       </div>
     </footer>
   );
